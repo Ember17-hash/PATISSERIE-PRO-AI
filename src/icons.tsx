@@ -1,0 +1,33 @@
+import type { CSSProperties } from 'react';
+const paths:Record<string,string>={
+dashboard:'M3 3h8v8H3z M13 3h8v5h-8z M13 10h8v11h-8z M3 13h8v8H3z',
+sparkles:'M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3z M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9L19 15z',
+book:'M4 5c3-1 5-1 8 1 3-2 5-2 8-1v14c-3-1-5-1-8 1-3-2-5-2-8-1z M12 6v14',
+flask:'M9 3h6 M10 3v7l-6 9c-1 2 1 2 2 2h12c1 0 3 0 2-2l-6-9V3 M7 15h10',
+calculator:'M6 3h12a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z M7 7h10 M8 11h1 M12 11h1 M16 11h1 M8 15h1 M12 15h1 M16 15h1 M8 18h1 M12 18h1 M16 18h1',
+scale:'M4 7h16 M4 17h16 M7 4v6 M17 14v6',
+academy:'M2 9l10-5 10 5-10 5L2 9z M6 11v6c3 3 9 3 12 0v-6 M22 9v7',
+leaf:'M20 3C8 3 3 7 4 15c1 5 8 6 12 1 3-4 4-8 4-13z M4 21c3-7 7-11 12-14',
+calendar:'M5 5h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z M7 3v4 M17 3v4 M3 10h18',
+box:'M3 7l9-4 9 4v10l-9 4-9-4V7z M3 7l9 5 9-5 M12 12v9 M8 5l9 5',
+library:'M4 4h4v16H4z M10 4h4v16h-4z M16 5l3-1 3 15-3 1z',
+layers:'M12 3l10 5-10 5L2 8l10-5z M2 12l10 5 10-5 M2 16l10 5 10-5',
+chart:'M4 20V4 M4 20h17 M8 16v-5 M13 16V7 M18 16v-8',
+settings:'M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z M10 3h4l1 3 3 1 3 3-2 3 1 4-4 2-3 2-3-2-4-1-1-4 1-3 1-3 3-2z',
+plus:'M12 5v14 M5 12h14',arrow:'M5 12h14 M13 6l6 6-6 6',chevron:'M9 6l6 6-6 6',
+moon:'M20 15a8 8 0 0 1-11-11 8.5 8.5 0 1 0 11 11z',
+sun:'M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z M12 2v3 M12 19v3 M2 12h3 M19 12h3 M5 5l2 2 M17 17l2 2 M5 19l2-2 M17 7l2-2',
+menu:'M3 6h18 M3 12h18 M3 18h18',close:'M6 6l12 12 M18 6L6 18',
+clock:'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z M12 7v5l4 2',
+alert:'M12 3l10 18H2L12 3z M12 9v5 M12 17h.01',
+search:'M10 4a6 6 0 1 0 0 12 6 6 0 0 0 0-12z M15 15l6 6',
+chat:'M4 4h16v12H9l-5 4z M8 9h8 M8 12h5',
+camera:'M3 7h4l2-3h6l2 3h4v13H3z M12 10a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7z',
+check:'M4 12l5 5L20 6',award:'M12 3a6 6 0 1 0 0 12 6 6 0 0 0 0-12z M8 14l-2 7 6-3 6 3-2-7',
+print:'M6 9V3h12v6 M6 17H3V9h18v8h-3 M6 14h12v7H6z',
+edit:'M4 20l4-1L21 6l-3-3L5 16z M15 6l3 3',trash:'M4 6h16 M9 6V3h6v3 M6 6l1 15h10l1-15 M10 10v7 M14 10v7',
+cloche:'M3 17h18 M5 15c0-5 3-9 7-9s7 4 7 9 M10 4h4 M12 4v2 M2 20h20',
+whisk:'M15 3c-6 2-11 8-10 12 1 3 4 4 7 2 4-3 6-9 3-14z M15 3c-2 6-5 11-10 13 M12 17l5 5 M15 19l3-3',
+bulb:'M9 18h6 M9 21h6 M8 15c0-2-3-4-3-8a7 7 0 0 1 14 0c0 4-3 6-3 8z'
+};
+export function Icon({name,size=20,style,className=''}:{name:string,size?:number,style?:CSSProperties,className?:string}){return <svg className={className} style={style} width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.65" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d={paths[name]||paths.sparkles}/></svg>}
