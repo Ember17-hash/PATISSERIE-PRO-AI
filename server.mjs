@@ -113,5 +113,5 @@ if(!existsSync(file)){res.writeHead(503);return res.end('Run the build first.');
 res.writeHead(200,{'Content-Type':mime[extname(file)]||'application/octet-stream'});res.end(readFileSync(file));
 }catch(e){if(!res.headersSent)json(res,400,{error:e.message||'Request failed'});else res.end();}
 });
-server.listen(Number(process.env.PORT||3000),process.env.HOST||'127.0.0.1',()=>console.log('Patisserie Pro AI at http://'+(process.env.HOST||'127.0.0.1')+':'+(process.env.PORT||3000)));
+server.listen(Number(process.env.PORT||3000),process.env.HOST||'0.0.0.0',()=>console.log('Patisserie Pro AI at http://'+(process.env.HOST||'127.0.0.1')+':'+(process.env.PORT||3000)));
 
