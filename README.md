@@ -30,7 +30,15 @@ npm start
 
 The built application runs at the same address. The included `dist` directory can be served by `npm start` immediately with Node.js 24.
 
-## AI setup
+## Run in GitHub Codespaces
+
+On GitHub, select **Code → Codespaces → Create codespace on main**. The included dev container installs dependencies, builds the app and starts the full Node server automatically. Open port **3000** from the Ports tab. The forwarded port is private by default.
+
+For AI responses, add `OPENAI_API_KEY` as a GitHub Codespaces secret with access to this repository before creating or restarting the codespace. API usage can incur charges. Codespaces has usage allowances and may incur hosting charges. It stops after inactivity and is intended for development and testing. Keep backups of important workspace data before deleting a codespace.
+
+GitHub Pages continues to serve the standalone edition. Use the forwarded Codespaces URL for the full app.
+
+## Local AI setup
 
 Copy `.env.example` to `.env` and set `OPENAI_API_KEY` to your own API key. Restart the application. The key is read by the server only. Optionally set `OPENAI_MODEL` to a compatible Responses API model. AI chat, recipe generation, rescue, ingredient suggestions and flavour pairing use this connection and incur provider usage charges. The interface displays setup guidance when the key is absent.
 

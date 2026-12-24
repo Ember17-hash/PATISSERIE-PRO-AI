@@ -1,0 +1,16 @@
+{
+  "name": "Patisserie Pro AI",
+  "build": { "dockerfile": "Dockerfile" },
+  "remoteUser": "node",
+  "containerEnv": {
+    "HOST": "0.0.0.0",
+    "PORT": "3000",
+    "COOKIE_SECURE": "1"
+  },
+  "forwardPorts": [3000],
+  "portsAttributes": {
+    "3000": { "label": "Patisserie Pro AI", "onAutoForward": "notify" }
+  },
+  "postCreateCommand": "npm ci && npm run build",
+  "postStartCommand": "npm start"
+}
